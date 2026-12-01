@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+data/
+runs/
+vendor/
+.env
+.env.*
+model-path.txt
+*.log
+*.zip
+.DS_Store

@@ -1,0 +1,17 @@
+tools:
+  - class_name: agentic_rl.tool.CalculatorTool
+    config:
+      type: native
+    tool_schema:
+      type: function
+      function:
+        name: calculator
+        description: Evaluate arithmetic using numbers, parentheses, +, -, *, and /. Returns a number or an error.
+        parameters:
+          type: object
+          properties:
+            expression:
+              type: string
+              description: An arithmetic expression, for example (3+4)*5.
+          required: [expression]
+          additionalProperties: false
